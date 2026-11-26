@@ -1,0 +1,18 @@
+{
+  "name": "openbelt",
+  "displayName": "OpenBelt",
+  "version": "0.1.0",
+  "description": "Build and run small web apps for your workspace over MCP, with data, realtime, functions, and shared connections.",
+  "author": {
+    "name": "OpenBelt",
+    "email": "hello@openbelt.com"
+  },
+  "homepage": "https://openbelt.com",
+  "repository": "https://github.com/janedogco/openbelt-plugin-cursor",
+  "license": "MIT",
+  "keywords": ["openbelt", "mcp", "apps", "internal-tools", "connections"],
+  "logo": "assets/openbelt-icon.png",
+  "mcpServers": "mcp.json",
+  "skills": "skills/",
+  "commands": "commands/"
+}
